@@ -32,6 +32,7 @@ struct ContentView: View {
                     .foregroundStyle(.tint)
             }
             Text("WEEE")
+            Text("WOO")
         }
         .padding()
     }
