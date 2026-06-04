@@ -14,6 +14,7 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, world!")
+            Text("Hai, Satria!")
             Circle()
                 .frame(width: 100, height: 100)
                 .imageScale(.large)
