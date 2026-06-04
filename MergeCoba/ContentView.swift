@@ -31,6 +31,7 @@ struct ContentView: View {
                     .imageScale(.large)
                     .foregroundStyle(.tint)
             }
+            Text("WAAWRAW")
         }
         .padding()
     }
